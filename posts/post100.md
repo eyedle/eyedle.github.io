@@ -1,6 +1,6 @@
-# My 100th Post
+# 1st post
 
-Today I want to share a video I like:
+Attitude:
 
 <iframe width="560" height="315"
         src="https://www.youtube.com/embed/WVDH2Rm-ECA"

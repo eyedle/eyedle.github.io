@@ -9,151 +9,108 @@
 <body>
   <header>
     <h1>Semyon Fast</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="blog.html">Blog</a>
-    </nav>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="blog.html">Blog</a>
+      </nav>
   </header>
   <main>
-    <section>
-      <h2>About Me</h2>
-      <p>Hello! I am a tech entrepreneur.</p>
+    <!-- ABOUT ME (photo added) -->
+    <section class="about">
+      <div class="about-text">
+        <h2>About me</h2>
+        <p>Hello! I am an entrepreneur. I've been building tech products since 2020, after achieving a degree in physics.</p>
+        <p>My approach is to estimate the available resources and apply them thougtfully to implement prospective ideas.</p>
+        <p>Preferably, such projects should solve real world issues, be subjectively cool, and stay profitable - to fuel more ambitious ventures eventually.</p>
+      </div>
+      <div class="about-photo">
+        <!-- CHANGE: your photo -->
+        <img src="images/main_photo.jpg" alt="Semyon Fast" />
+      </div>
     </section>
-    <!-- New Contacts Section -->
-    <section>
-      <h2>Contacts</h2>
-      <p>Feel free to connect with me:</p>
-      <p>
-        <a href="https://www.instagram.com/eye.dle" target="_blank">Instagram</a> | 
-        <a href="https://www.linkedin.com/in/semyon-fast" target="_blank">LinkedIn</a> | 
-        <a href="https://t.me/samf416" target="_blank">Telegram</a> | 
-        <a href="https://x.com/eye_dle" target="_blank">X</a>
-      </p>
-    </section>
-    <section>
-      <h2>Projects</h2>
-      <ul class="project-list">
-        <!-- Knei -->
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/knei.png" alt="Knei Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Knei</strong> · Founder, CEO</p>
-            <p class="project-dates">Aug 2023 – Present</p>
-            <p class="project-status">Current status: Active</p>
-            <p class="project-description">
-              Knei is a relationships interface. It helps to maintain thoughtful relations with people in your life.
-            </p>
-            <p class="project-description">
-              <a href="https://knei.space" target="_blank">https://knei.space</a>
-            </p>
-          </div>
-        </li>
 
-        <!-- Mate -->
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/mate.png" alt="Mate Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Mate</strong> · Co-founder, CEO</p>
-            <p class="project-dates">Jul 2021 – Oct 2022</p>
-            <p class="project-status">Current status: Terminated</p>
-            <p class="project-description">
-              Mate – matchmaking reel builder for groups and communities 
-              <a href="https://t.me/WaveMateBot" target="_blank">https://t.me/WaveMateBot</a>
-            </p>
-          </div>
-        </li>
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/audigram.png" alt="Audigram Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Audigram</strong> · Maker</p>
-            <p class="project-dates">Sep 2021 – Feb 2022</p>
-            <p class="project-status">Current status: Terminated. If anyone is proficient with Android development and Tdlib - reach out, might revive.</p>
-            <p class="project-description">
-              Audigram is a simple Android app to listen any Telegram texts, voiced by text-to-speech. 
-            </p>
-            <p class="project-description">
-              Follow your route with audio commands and leave custom geomessages for others.
-            </p>
-          </div>
-        </li>
-        <!-- Red Hood -->
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/redhood.png" alt="Red Hood Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Red Hood</strong> · Founder</p>
-            <p class="project-dates">Dec 2020 – Feb 2022</p>
-            <p class="project-status">Current status: Terminated</p>
-            <p class="project-description">
-              Red Hood is an audio navigation app for citizens 
-              (<a href="https://red-hood.webflow.io" target="_blank">red-hood.webflow.io</a>)
-            </p>
-            <p class="project-description">
-              Follow your route with audio commands and leave custom geomessages for others.
-            </p>
-          </div>
-        </li>
-
-        <!-- Bazar -->
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/bazar.png" alt="Bazar Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Bazar</strong> · Co-founder, CEO</p>
-            <p class="project-dates">Apr 2020 – Jun 2021</p>
-            <p class="project-status">Current status: Terminated</p>
-            <p class="project-description">
-              Mobile AR menu for bars and restaurants 
-              (<a href="https://www.instagram.com/bazarfilters" target="_blank">Instagram</a>)
-            </p>
-          </div>
-        </li>
-
-        <!-- Shum -->
-        <li class="project-item">
-          <div class="project-logo">
-            <img src="images/shum.png" alt="Shum Logo" />
-          </div>
-          <div class="project-details">
-            <p class="project-title"><strong>Shum</strong> · Co-founder</p>
-            <p class="project-dates">Mar 2020 – Jun 2020</p>
-            <p class="project-status">Current status: Terminated</p>
-            <p class="project-description">
-              Application to record and post 1-minute audio stories.
-            </p>
-            <p class="project-description">
-              Sometimes it is necessary to record valuable information quickly.
-            </p>
-          </div>
-        </li>
-      </ul>
-    </section>
-    <section>
-      <h2>Education</h2>
+    <section class="secondary">
+      <h3>Education</h3>
       <ul>
-        <li><strong>MSc</strong> Photonics – Skoltech '20</li>
-        <li><strong>BSc</strong> Physics (Quantum Optics) – Novosibirsk State University '18</li>
-        <li><strong>Student</strong></li>
+        <li><strong>MSc</strong>: Photonics – Skoltech '20</li>
+        <li><strong>BSc</strong>: Physics (quantum optics) – Novosibirsk State University '18</li>
+        <li><strong>Student</strong>: Math and physics class – SESC NSU '14</li>
         <!-- more items -->
       </ul>
     </section>
+
+    <!-- COOPERATION SECTION -->
+    <section>
+      <h2>Cooperate with me through</h2>
+      <div class="coop-list">
+        
+        <!-- Card 1 -->
+        <div class="coop-card">
+          <img src="images/cofounder.jpg" alt="cofounder_sf_photo" />
+          <div>
+            <h3>Co-founding</h3>
+            <p>To get a stake in the future, one has to work on ambitious projects today. Personally, I have a few ideas in the social media and deep tech domains (neural interfaces, AR?). I am able to allocate 20~>60 hrs a week to work on a startup.<br>
+            Let me know if you want to build something great and have a time to try. Would be excited to see what we have in common.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="coop-card">
+          <img src="images/funding.jpg" alt="funding_sf_photo" />
+          <div>
+            <h3>Funding</h3>
+            <p>There are several ideas in social networks, web interfaces, and media I am passionate about. Rougly, I need $60k-$250k to make a competitive product for one of them as a founder.<br>
+            If you are looking to invest into moonshot ventures, get in touch. We might find a shared vision on what will impact markets in the future.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="coop-card">
+          <img src="images/following.jpg" alt="following_sf_photo" />
+          <div>
+            <h3>Following</h3>
+            <p>As mentioned, I build tech products, read about science, change places from time to time, and freelance to keep things together somehow. Also I have a book-size collection of the notes on various domains of human activity.<br> 
+              You are welcome to check my media to spot an actionable cooperation. Or just say hi about something interesting to you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts-section">
+      <h2>Contacts</h2>
+      <p>Conventional ways to connect with me. Will be glad to hear from you.</p>
+      <p class="contacts">
+        <a href="mailto:semyonf.business@gmail.com">Email</a>
+        <a href="https://t.me/samf416" target="_blank">Telegram</a>
+        <a href="https://x.com/eye_dle" target="_blank">X</a>
+        <a href="https://www.instagram.com/eye.dle" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/in/semyon-fast" target="_blank">LinkedIn</a>
+      </p>
     <!-- Danger Zone -->
     <div class="danger-zone">
-        <button class="danger-toggle" onclick="toggleDanger()">Curiousity Zone ▼</button>
+        <button class="danger-toggle" onclick="toggleDanger()">▼ Curiousity zone</button>
+        <p class="danger-hint"></p>
         <div id="danger-content" class="danger-content">
-            <p><strong>Secret Contact 1:</strong> tg@untrepreneur</p>
-            <p><strong>Secret Contact 2:</strong> ig@untreprise</p>
+          <p>Informal social profiles. If you are "fine" with one of those, we might be able to spend time beyond the business cooperation.</p>
+          <p><strong>Channel of the hate and frustration</strong> tg@untrepreneur</p>
+          <p><strong>Reels with music</strong> ig@untreprise</p>
+          <p><strong>Music I liked</strong> vk@fast_ss</p>
+          <p><strong>Occasional gaming</strong> steam@eyedle</p>
         </div>
     </div>
+    </section>
+
   </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>Made by SF</p>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

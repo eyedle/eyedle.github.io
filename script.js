@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   toggle.addEventListener('click', () => {
     const visible = content.classList.toggle('show');
     // update button text arrow
-    toggle.textContent = visible ? 'Danger Zone ▲' : 'Danger Zone ▼';
+    toggle.textContent = visible ? '▲ Curiousity zone' : '▼ Curiousity zone';
     // maintain aria
     content.setAttribute('aria-hidden', visible ? 'false' : 'true');
   });
