@@ -1,6 +1,6 @@
-# 1st post
+# Test post
 
-Attitude:
+Random (not completely) song:
 
 <iframe width="560" height="315"
         src="https://www.youtube.com/embed/WVDH2Rm-ECA"
