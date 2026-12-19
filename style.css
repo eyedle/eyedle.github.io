@@ -121,6 +121,8 @@ nav a {
 }
 .project-details {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .project-title {
   font-size: 1.05rem;
@@ -135,6 +137,98 @@ nav a {
 .project-description {
   margin: 0.4rem 0 0 0;
   font-size: 0.95rem;
+}
+
+@media (max-width: 520px) {
+  :is(.home-page, .projects-page) header {
+    display: block;
+    padding-bottom: 0.75rem;
+  }
+  :is(.home-page, .projects-page) header h1 {
+    margin: 0 0 0.4rem;
+  }
+  :is(.home-page, .projects-page) .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+  :is(.home-page, .projects-page) .site-nav a {
+    margin-left: 0;
+  }
+
+  .home-page .about {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .home-page .about-photo {
+    justify-content: center;
+    order: -1;
+  }
+  .home-page .about-photo img {
+    width: min(180px, 100%);
+    height: auto;
+    aspect-ratio: 1;
+    margin-left: 0;
+  }
+
+  /* Keep each photo and heading together; give the copy the whole card. */
+  .home-page .coop-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-page .coop-card {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: center;
+  }
+  .home-page .coop-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  .home-page .coop-card > div {
+    display: contents;
+  }
+  .home-page .coop-card h3 {
+    font-size: 1.2rem;
+  }
+  .home-page .coop-card p {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+  }
+
+  /* Keep the logo beside the title and give the description the whole row. */
+  .project-item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.4rem 0.75rem;
+    overflow-wrap: anywhere;
+  }
+  .project-logo img {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin-right: 0;
+  }
+  .project-details {
+    display: contents;
+  }
+  .project-meta {
+    align-self: center;
+    grid-column: 2;
+  }
+  .project-status {
+    margin: 0.2rem 0 0;
+  }
+  .project-item .project-description {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
 }
 
 .danger-zone {
