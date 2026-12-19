@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog - Semyon Fast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Semyon Fast</h1>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="blog.html" class="active">Blog</a>
+    </nav>
+  </header>
+
+  <main id="post-container">
+    <p>Loading post...</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <script>
+    async function loadPost() {
+      const params = new URLSearchParams(window.location.search);
+      const post = params.get('post');
+
+      if (!post) {
+        document.getElementById('post-container').innerHTML =
+          '<p>Post not found.</p>';
+        return;
+      }
+
+      try {
+        const res = await fetch(`posts/${post}.md`);
+
+        if (!res.ok) {
+          throw new Error('Post not found');
+        }
+
+        const text = await res.text();
+
+        document.getElementById('post-container').innerHTML =
+          `<article>${marked.parse(text)}</article>`;
+
+      } catch (error) {
+        console.error(error);
+
+        document.getElementById('post-container').innerHTML =
+          '<p>Could not load this post.</p>';
+      }
+    }
+
+    loadPost();
+  </script>
+
+</body>
+</html>

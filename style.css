@@ -172,3 +172,8 @@ nav a {
 .danger-content.show {
   display: block;
 }
+
+.blog-preview a {
+  display: block;
+  margin-top: 10px;
+}

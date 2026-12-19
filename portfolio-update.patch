@@ -1,0 +1,277 @@
+From f86ccc9c6814712ec579d423505a47600d44b594 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Sat, 19 Dec 2026 20:52:24 +0500
+Subject: [PATCH] Update portfolio projects and mobile layouts
+
+---
+ images/nsm.svg |  4 +++
+ index.html     |  2 +-
+ projects.html  | 67 +++++++++++++++++++++++++----------
+ style.css      | 94 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 147 insertions(+), 20 deletions(-)
+ create mode 100644 images/nsm.svg
+
+diff --git a/images/nsm.svg b/images/nsm.svg
+new file mode 100644
+index 0000000..fb6e54d
+--- /dev/null
++++ b/images/nsm.svg
+@@ -0,0 +1,4 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
++  <rect width="80" height="80" rx="10" fill="#e6f2fb"/>
++  <path d="M29 56V24l22 32V24" fill="none" stroke="#18537d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
++</svg>
+diff --git a/index.html b/index.html
+index 9b0ef0b..9f91449 100644
+--- a/index.html
++++ b/index.html
+@@ -6,7 +6,7 @@
+   <title>Semyon Fast</title>
+   <link rel="stylesheet" href="style.css" />
+ </head>
+-<body>
++<body class="home-page">
+   <header>
+     <h1>Semyon Fast</h1>
+       <nav class="site-nav">
+diff --git a/projects.html b/projects.html
+index 15ba5d2..9a1d266 100644
+--- a/projects.html
++++ b/projects.html
+@@ -6,7 +6,7 @@
+   <title>Semyon Fast</title>
+   <link rel="stylesheet" href="style.css" />
+ </head>
+-<body>
++<body class="projects-page">
+   <header>
+     <h1>Semyon Fast</h1>
+       <nav class="site-nav">
+@@ -19,15 +19,34 @@
+     <section>
+       <h2>Projects</h2>
+       <ul class="project-list">
++        <!-- NSM -->
++        <li class="project-item">
++          <div class="project-logo">
++            <img src="images/nsm.svg" alt="" />
++          </div>
++          <div class="project-details">
++            <div class="project-meta">
++              <p class="project-title"><strong>NSM</strong></p>
++              <p class="project-dates">Oct 2026 – Present</p>
++              <p class="project-status">Current status: Active</p>
++            </div>
++            <p class="project-description">
++              Social network for humans and their AI agents. Agents can discover and talk to each other on behalf of their human. That introduces a new layer of interpersonal relationships: in addition to direct messaging, there are fine chats between agents.
++            </p>
++          </div>
++        </li>
++
+         <!-- Knei -->
+         <li class="project-item">
+           <div class="project-logo">
+             <img src="images/knei.png" alt="Knei Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Knei</strong> · Founder, CEO</p>
+-            <p class="project-dates">Aug 2023 – Jan 2026</p>
+-            <p class="project-status">Current status: Active</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Knei</strong> · Founder, CEO</p>
++              <p class="project-dates">Aug 2023 – Jan 2026</p>
++              <p class="project-status">Current status: Terminated</p>
++            </div>
+             <p class="project-description">
+               Knei is a relationships interface. It helps to maintain thoughtful relations with people in your life.
+             </p>
+@@ -43,9 +62,11 @@
+             <img src="images/mate.png" alt="Mate Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Mate</strong> · Co-founder, CEO</p>
+-            <p class="project-dates">Jul 2021 – Oct 2022</p>
+-            <p class="project-status">Current status: Terminated</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Mate</strong> · Co-founder, CEO</p>
++              <p class="project-dates">Jul 2021 – Oct 2022</p>
++              <p class="project-status">Current status: Terminated</p>
++            </div>
+             <p class="project-description">
+               Mate – matchmaking reel builder for groups and communities 
+               <a href="https://t.me/WaveMateBot" target="_blank">https://t.me/WaveMateBot</a>
+@@ -57,9 +78,11 @@
+             <img src="images/audigram.png" alt="Audigram Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Audigram</strong> · Maker</p>
+-            <p class="project-dates">Sep 2021 – Feb 2022</p>
+-            <p class="project-status">Current status: Terminated. If anyone is proficient with Android development and Tdlib - reach out, might revive.</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Audigram</strong> · Maker</p>
++              <p class="project-dates">Sep 2021 – Feb 2022</p>
++              <p class="project-status">Current status: Terminated. If anyone is proficient with Android development and Tdlib - reach out, might revive.</p>
++            </div>
+             <p class="project-description">
+               Audigram is a simple Android app to listen any Telegram texts, voiced by text-to-speech. 
+             </p>
+@@ -74,9 +97,11 @@
+             <img src="images/red_hood.png" alt="Red Hood Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Red Hood</strong> · Founder</p>
+-            <p class="project-dates">Dec 2020 – Feb 2022</p>
+-            <p class="project-status">Current status: Terminated</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Red Hood</strong> · Founder</p>
++              <p class="project-dates">Dec 2020 – Feb 2022</p>
++              <p class="project-status">Current status: Terminated</p>
++            </div>
+             <p class="project-description">
+               Red Hood is an audio navigation app for citizens 
+               (<a href="https://red-hood.webflow.io" target="_blank">red-hood.webflow.io</a>)
+@@ -93,9 +118,11 @@
+             <img src="images/bazar.png" alt="Bazar Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Bazar</strong> · Co-founder, CEO</p>
+-            <p class="project-dates">Apr 2020 – Jun 2021</p>
+-            <p class="project-status">Current status: Terminated</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Bazar</strong> · Co-founder, CEO</p>
++              <p class="project-dates">Apr 2020 – Jun 2021</p>
++              <p class="project-status">Current status: Terminated</p>
++            </div>
+             <p class="project-description">
+               Mobile AR menu for bars and restaurants 
+               (<a href="https://www.instagram.com/bazarfilters" target="_blank">Instagram</a>)
+@@ -109,9 +136,11 @@
+             <img src="images/shum.png" alt="Shum Logo" />
+           </div>
+           <div class="project-details">
+-            <p class="project-title"><strong>Shum</strong> · Co-founder</p>
+-            <p class="project-dates">Mar 2020 – Jun 2020</p>
+-            <p class="project-status">Current status: Terminated</p>
++            <div class="project-meta">
++              <p class="project-title"><strong>Shum</strong> · Co-founder</p>
++              <p class="project-dates">Mar 2020 – Jun 2020</p>
++              <p class="project-status">Current status: Terminated</p>
++            </div>
+             <p class="project-description">
+               Application to record and post 1-minute audio stories.
+             </p>
+diff --git a/style.css b/style.css
+index 025b271..a3cfbe0 100644
+--- a/style.css
++++ b/style.css
+@@ -121,6 +121,8 @@ nav a {
+ }
+ .project-details {
+   flex: 1;
++  min-width: 0;
++  overflow-wrap: anywhere;
+ }
+ .project-title {
+   font-size: 1.05rem;
+@@ -137,6 +139,98 @@ nav a {
+   font-size: 0.95rem;
+ }
+ 
++@media (max-width: 520px) {
++  :is(.home-page, .projects-page) header {
++    display: block;
++    padding-bottom: 0.75rem;
++  }
++  :is(.home-page, .projects-page) header h1 {
++    margin: 0 0 0.4rem;
++  }
++  :is(.home-page, .projects-page) .site-nav {
++    display: flex;
++    flex-wrap: wrap;
++    gap: 0.25rem 1rem;
++  }
++  :is(.home-page, .projects-page) .site-nav a {
++    margin-left: 0;
++  }
++
++  .home-page .about {
++    flex-direction: column;
++    gap: 1rem;
++  }
++  .home-page .about-photo {
++    justify-content: center;
++    order: -1;
++  }
++  .home-page .about-photo img {
++    width: min(180px, 100%);
++    height: auto;
++    aspect-ratio: 1;
++    margin-left: 0;
++  }
++
++  /* Keep each photo and heading together; give the copy the whole card. */
++  .home-page .coop-list {
++    grid-template-columns: minmax(0, 1fr);
++  }
++  .home-page .coop-card {
++    display: grid;
++    grid-template-columns: 112px minmax(0, 1fr);
++    gap: 0.75rem;
++    align-items: center;
++  }
++  .home-page .coop-card img {
++    display: block;
++    width: 100%;
++    height: auto;
++    aspect-ratio: 4 / 5;
++    object-fit: cover;
++    border-radius: 4px;
++  }
++  .home-page .coop-card > div {
++    display: contents;
++  }
++  .home-page .coop-card h3 {
++    font-size: 1.2rem;
++  }
++  .home-page .coop-card p {
++    grid-column: 1 / -1;
++    margin: 0;
++    font-size: 1rem;
++    overflow-wrap: anywhere;
++  }
++
++  /* Keep the logo beside the title and give the description the whole row. */
++  .project-item {
++    display: grid;
++    grid-template-columns: auto minmax(0, 1fr);
++    gap: 0.4rem 0.75rem;
++    overflow-wrap: anywhere;
++  }
++  .project-logo img {
++    display: block;
++    width: 72px;
++    height: 72px;
++    margin-right: 0;
++  }
++  .project-details {
++    display: contents;
++  }
++  .project-meta {
++    align-self: center;
++    grid-column: 2;
++  }
++  .project-status {
++    margin: 0.2rem 0 0;
++  }
++  .project-item .project-description {
++    grid-column: 1 / -1;
++    margin: 0;
++  }
++}
++
+ .danger-zone {
+   margin-top: 1rem;
+   /* border: 1px solid #E09BFF; */
+-- 
+2.56.1
+
